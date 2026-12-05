@@ -1,0 +1,6 @@
+{
+  "name": "ORJİNAL SÖZLER®",
+  "description": "Sözün en gerçek hali. Özgün Türkçe güzel sözler, anlamlı, aşk, ağır, motivasyon ve özlü sözler platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
